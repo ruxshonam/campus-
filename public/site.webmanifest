@@ -1,0 +1,18 @@
+{
+  "name": "CAMPUS AI ACADEMY",
+  "short_name": "Campus AI",
+  "description": "Oltinko‘l tumani, Andijon viloyatidagi IT, Robototexnika, Grafik Dizayn va Sun’iy Intellekt ta’lim platformasi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
